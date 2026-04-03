@@ -125,6 +125,13 @@ export default function Hero() {
             >
               Get in Touch
             </a>
+            <a
+              href="/resume.pdf"
+              download
+              className="px-8 py-3 border border-[#f59e0b] text-[#f59e0b] font-semibold uppercase tracking-wider text-sm hover:bg-[#f59e0b] hover:text-black transition-colors duration-300 rounded-sm"
+            >
+              Download Resume
+            </a>
           </motion.div>
         </motion.div>
 
